@@ -40,4 +40,30 @@ console.log(arr);           // [ 1, 'hi', 'namste', 'Javascript' ]
 // })
 // console.log(ne);                    //undefined
 
+// 7] map()         => iterate on each ele and give new arr with modificaion
+// const changeArr = arr.map((item)=>{
+//     return item  
+// })
+// console.log(changeArr);                  //[ 1, 'hi', 'namste', 'Javascript' ]
+
+//  8] filter()         => give new arr my matched condition
+
+let num = [1,2,3,4,90,87,66]
+
+// const filteredArr = num.filter(item =>{
+//     if(item>50) return item
+// })
+
+// console.log(filteredArr);            // [ 90, 87, 66 ]
+
+// const MapArr = num.map(item =>{
+//     if(item>50) return item
+// })
+
+// console.log(MapArr);         // [ undefined,  undefined, undefined, undefined,90,87,66]
+
+
+
+
+
 
