@@ -14,9 +14,9 @@
 
 // 1] PUSH                => add eles at last          // modify original
 
-let arr = [1,"hi"]
-arr.push("namste", "Javascript")
-console.log(arr);           // [ 1, 'hi', 'namste', 'Javascript' ]
+// let arr = [1,"hi"]
+// arr.push("namste", "Javascript")
+// console.log(arr);           // [ 1, 'hi', 'namste', 'Javascript' ]
 
 // 2] pop()                 => remove last ele          // modify original
 // arr.pop()
@@ -48,7 +48,7 @@ console.log(arr);           // [ 1, 'hi', 'namste', 'Javascript' ]
 
 //  8] filter()         => give new arr my matched condition
 
-let num = [1,2,3,4,90,87,66]
+let num = [1,4,90,66]
 
 // const filteredArr = num.filter(item =>{
 //     if(item>50) return item
@@ -62,8 +62,24 @@ let num = [1,2,3,4,90,87,66]
 
 // console.log(MapArr);         // [ undefined,  undefined, undefined, undefined,90,87,66]
 
+// console.log(num , "after");
+// const newArr = [...num] 
+// console.log(newArr, "after");
+
+// num.push(100)
+// console.log(num, "before");
+// console.log(newArr, "before");
+
+
+let a = [1,2,3,4,"j",5,6, "hi","no"]
+
+const b = a.reverse()
+console.log(b);
+console.log(a);
 
 
 
 
+// const b = a.slice(1,a.length-2)
+// console.log(b);
 
