@@ -1,6 +1,6 @@
 #  PVM => convert code to byte code
 
-string = "hello ji"
+# string = "hello ji"
 
 ### indexing
 
@@ -59,4 +59,44 @@ string = "hello ji"
 
 #  conditional statements
 
+# num1 = input("enter 1st number :  ")
+# num2 = input("enter 2nd number : ")
 
+# if num1> num2:
+#     print(f"{num1} is greater than {num2}")
+
+# else:
+#     print(f"{num2} is greater than {num1}")
+
+
+
+# gender = input("gender :  (m /f)")
+
+# if gender== 'm' or gender =="M":
+#     print("Good morning sir...")
+
+# elif gender == 'f' or gender == "F":
+#     print("Good morning mam...")
+
+# else :
+#     print("gender not specified.... sorry")
+
+
+# num =int( input("give your number: "))
+
+# if num %2 ==0:
+#     print(f"{num} is even")
+
+# else : 
+#     print(f"{num} is odd")
+
+
+
+# name = input(" your name: ")
+# age = int(input("your age : "))
+
+# if age>=18:
+#     print(f'hello {name}! your can vote')
+
+# else:
+#     print(f"hello {name}! your can't vote, you can vote after {18-age} years")
