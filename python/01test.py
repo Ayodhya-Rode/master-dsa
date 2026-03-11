@@ -100,3 +100,209 @@
 
 # else:
 #     print(f"hello {name}! your can't vote, you can vote after {18-age} years")
+
+
+# year = int(input("enter year"))
+
+# if year %100== 0 and year % 400== 0:
+#     print("leap year")
+# elif year %100 !=0 and year %4 ==0:
+#     print("leap year")
+# else:
+#     print("not leap year")
+
+# --------------------------------------------------------------------------------------------------------------
+
+# For Loop
+
+# Q.  Accept an integer and Print hello world n times
+
+# n = int(input("enter random number to proceed : "))
+
+# for i in range(1,n+1,1):
+#     print(" hello world ")
+
+
+# Q.  Print natural number up to n
+
+# n = int(input("enter random number to proceed : "))
+
+# for i in range(1,n+1,1):
+#     print(i)
+
+
+# n = int(input("enter random number to proceed : "))
+# sum= 0
+# for i in range(1,n+1,1):
+#     sum += i
+#     # print(i)
+
+# print(sum)
+
+
+# Q.  Reverse for loop. Print n to 1
+
+# n= int(input("give number:  "))
+
+# for i in range(n,0,-1):
+#     print(i)
+
+
+# Q.  Take a number as input and print its table
+
+# n= int(input("your number : "))
+
+# for i in range(1,11,1):
+#     print(f"{n} * {i}  = {n * i}")
+
+
+# Q.  Sum up to n terms
+
+# n= int(input("enter  number : "))
+
+# sum = 0
+# for i in range(1,n+1,1):
+#     sum += i
+
+# print(sum)
+
+
+# Q. Factorial of a number
+
+# n = int(input(" give number : "))
+
+# fact = 1
+
+# for i in range(1,n+1,1):
+#     fact *= i
+
+# print(fact)
+
+
+# Q.  Print the sum of all even & odd numbers in a range separately
+
+# n = int(input("give ranger:  "))
+
+# even = 0
+# odd = 0
+
+# for i in range(n+1):
+#     if  i%2== 0:
+#         even+=i
+#     else:
+#         odd+= i
+
+# print(f" sum of even is {even}")
+# print(f" sum of odd is {odd}")
+
+
+# Q. Print all the factors of a number
+
+# n = int(input(" enter number to find factors : "))
+
+# for i in range(1,n+1,1):
+#     if n % i == 0:
+#         print(i)
+
+#  only perfect work for odd not even, then for even?
+
+# n = int(input(" enter number to find factors : "))
+# for i in range(1,int((n+1)/2),1):
+#     if n % i == 0:
+#         print(i)
+# print(n)
+
+
+# Q. Accept a number and check if it a perfect number or not. 
+
+# n = int(input(" enter number to find factors : "))
+# sum = 0
+
+# for i in range(1,n):
+#     if n %i == 0:
+#         sum += i
+
+# if sum == n :
+#     print( f"{n} is perfect number")
+# else:
+#     print( f"{n} is not a perfect number")
+
+
+# Q.  Check wether the number is prime or not
+
+# n = int(input(" enter number to find factors : "))
+
+# for i in range( 2, n  ) :
+#     if n % i == 0 :
+#         print(f" {n} is not prime")
+#         break
+# else :
+#         print(f"{n}is prime")
+
+
+
+# n = int(input(" enter number to find prime : "))
+# prime = True
+
+# for i in range(2, n):
+#     if n % i == 0 :
+#         prime = False
+#         break
+
+# if prime :
+#     print(" is prime")
+# else :
+#     print(" not prime")
+
+
+# Q. Reverse a string without using in build functions.
+
+# s = "abcd"      #dcba
+# n= ""
+# for i in range(len(s)-1, -1, -1):
+#     n = n + s[i]
+
+# print(n)
+
+# Q. Check string is Pallindrome or not
+
+# n = input(" your string :  ")
+# new = ""
+
+# for char in range(len(n)-1, -1,-1):
+#     new = new +  n[char]
+
+# if n == new :
+#     print(f"{n} is palindrome")
+
+# else: 
+#     print(f"{n} not palindrome")
+
+
+# Q. Count all letters, digits, and special symbols from a given string 
+
+# str1 = "P@#yn26at^&i5ve" 
+
+# chars = 0
+# digits = 0
+# symbols = 0
+
+# for count in range(0,len(str1)):
+#     if str1[count].isalpha():
+#         chars += 1
+#     elif str1[count].isdigit():
+#         digits +=1
+#     else :
+#         symbols +=1
+
+# print(f"chars are {chars}")
+# print(f"digits are {digits}")
+# print(f"symbols are {symbols}")
+
+
+
+
+
+
+
+
