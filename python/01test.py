@@ -22,8 +22,8 @@
 # a= int(a)
 # print(a, type(a))
 
-# a = 23
-# print(a/2)                #float result not int
+# a = 22
+# print(a/2)                # 11.0 float result not int
 
 
 # print(bool(0))
@@ -299,10 +299,76 @@
 # print(f"digits are {digits}")
 # print(f"symbols are {symbols}")
 
+#---------------------------------------------------------------------------------------
 
+# while loop questions
 
+# Q. Separate each digit of a number and print it on the new line
 
+# n = 121
+# n = int(input("input number: "))
 
+# while n > 0 :
+#     print( n%10)
+#     n = n // 10
+
+# Q.  Accept a number and print its reverse
+ 
+# n = int(input(" enter you number : ")) 
+
+# rev = 0
+# while n> 0 :
+#     rev = rev * 10 +  n % 10 
+#     n = n // 10
+
+# print( rev )
+
+# Q. Accept a number and check if it is a pallindromic number 
+
+# n = int(input(" enter you number : "))
+# copy = n
+# rev = 0
+
+# while n> 0 :
+#     rev = rev * 10 +  n % 10 
+#     n = n // 10
+
+# if copy == rev :
+#     print(f" {copy} is palindrome")
+
+# else: 
+#     print(f" {copy} is not a palindrome")
+
+#  Q.  Create a random number guessing game with python
+
+# import random
+
+# num = random.randint(1,10)
+
+# tries = 0
+
+# while True :
+#     guess = int(input("guess number in between 1 to 10 : "))
+
+#     if guess == num :
+#         tries += 1
+    #     print(f"your are right, number is {num} and you guess it in {tries} tries")
+    #     break
+
+    # elif guess > num :
+
+    #     tries += 1
+    #     print(f"too high and you guess it in {tries} tries")
+
+    # elif guess < num :
+    #     tries += 1
+    #     print(f"to low and you guess it in {tries} tries")
+
+    # else :
+    #     tries += 1
+    #     print(f"not in range of 1 to 10 and you guess it in {tries} tries")
+
+#  ---------------------------------------------------------------------------------------------------------
 
 
 
