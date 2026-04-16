@@ -71,13 +71,11 @@ let num = [1,4,90,66]
 // console.log(newArr, "before");
 
 
-let a = [1,2,3,4,"j",5,6, "hi","no"]
+// let a = [1,2,3,4,"j",5,6, "hi","no"]
 
-const b = a.reverse()
-console.log(b);
-console.log(a);
-
-
+// const b = a.reverse()
+// console.log(b);
+// console.log(a);
 
 
 // const b = a.slice(1,a.length-2)
